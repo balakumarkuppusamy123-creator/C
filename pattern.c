@@ -9,5 +9,7 @@ int main() {
             if(i%2==1&&j==1){printf("%d",i+1);}
             printf("%d",i);
         }
+        
     }
+    return 0;
 }
