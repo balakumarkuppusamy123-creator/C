@@ -1,7 +1,8 @@
 #include <stdio.h>
 int main(){
+    int k=0;
     void pattern(int n,int i,int j){
-        int k=0;
+
         if(i>n){
             return;
         }
