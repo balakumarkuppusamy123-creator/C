@@ -3,16 +3,16 @@ int main(){
     int k=0;
     void pattern(int n,int i,int j){
 
-        if(i>n){
+        if(j>n){
             return;
         }
-        if(j<=i){
+        if(i<=j){
             printf("%d ",k++);
-            pattern(n,i,j+1);
+            pattern(n,j,i+1);
         }
         else{
             printf("\n");
-            pattern(n,i+1,1);
+            pattern(n,j+1,1);
         }
     }
     int num;
