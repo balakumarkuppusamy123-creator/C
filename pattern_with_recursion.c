@@ -3,12 +3,12 @@ int main(){
     int k=0;
     void pattern(int n,int i,int j){
 
-        if(j>n){
+        if(i>n){
             return;
         }
-        if(i<=j){
+        if(j<=i){
             printf("* ",k++);
-            pattern(n,j,i+1);
+            pattern(n,i,j+1);
         }
         else{
             printf("\n");
