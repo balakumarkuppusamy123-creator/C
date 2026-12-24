@@ -7,6 +7,7 @@ int main(){
         }
         if(j<=i){
             printf("%d",k);
+            k++;
             pattern(n,i,j+1);
         }
         else{
