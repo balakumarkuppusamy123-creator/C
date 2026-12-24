@@ -1,11 +1,12 @@
 #include <stdio.h>
 int main(){
     void pattern(int n,int i,int j){
+        int k=1;
         if(i>n){
             return;
         }
         if(j<=i){
-            printf("*");
+            printf("%d",k);
             pattern(n,i,j+1);
         }
         else{
