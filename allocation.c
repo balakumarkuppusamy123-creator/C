@@ -5,7 +5,7 @@ int main(){
             return;
         }
         if(j<=i){
-            printf("*");
+            printf("%d",i);
             pattern(n,i,j+1);
         }
         else{
