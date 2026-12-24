@@ -7,12 +7,12 @@ int main(){
             return;
         }
         if(j<=i){
-            printf("* ",k++);
+            printf("* ");
             pattern(n,i,j+1);
         }
         else{
             printf("\n");
-            pattern(n,j+1,1);
+            pattern(n,i+1,1);
         }
     }
     int num;
