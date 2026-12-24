@@ -8,14 +8,14 @@ int main(){
         }
         if(j<=i){
             printf("* ");
-            pattern(n,i,j+1);
+            pattern(n,i,j-1);
         }
         else{
             printf("\n");
-            pattern(n,i+1,1);
+            pattern(n,i-1,1);
         }
     }
     int num;
     scanf("%d",&num);
-    pattern(num,1,1);
+    pattern(num,num,num);
 }
