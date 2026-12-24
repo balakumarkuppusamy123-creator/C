@@ -17,5 +17,5 @@ int main(){
     }
     int num;
     scanf("%d",&num);
-    pattern(num,num,num);
+    pattern(num,1,1);
 }
