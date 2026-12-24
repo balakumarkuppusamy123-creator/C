@@ -1,21 +1,26 @@
 #include <stdio.h>
-int main(){
-    int k=0;
-    void pattern(int n,int i,int j){
 
-        if(i>n){
-            return;
-        }
-        if(j<=i){
-            printf("* ");
-            pattern(n,i,j-1);
-        }
-        else{
-            printf("\n");
-            pattern(n,i-1,1);
-        }
+void pattern(int n, int i, int j) {
+    // Base case: if row 'i' drops below 1, stop recursion
+    if (i < 1) {
+        return;
     }
+
+   
+    if (j <= i) {
+        printf("* ");
+        pattern(n, i, j + 1);
+    } else {
+        printf("\n");
+        pattern(n, i - 1, 1);
+    }
+}
+
+int main() {
     int num;
-    scanf("%d",&num);
-    pattern(num,1,1);
+    if (scanf("%d", &num) == 1 && num > 0) {
+        
+        pattern(num, num, 1);
+    }
+    return 0;
 }
