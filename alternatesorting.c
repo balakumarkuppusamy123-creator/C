@@ -18,7 +18,8 @@ int main() {
         }
         
     }
-    for (int k = 0; k < n; k++) {
+    for (int k = 0; k < n/2; k++) {
+        printf("%d ",a[n-i-1] );
         
     }
 	return 0;
