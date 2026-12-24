@@ -7,7 +7,7 @@ int main() {
         for(int j=1;j<=n;j++){
             if(i%2==0&&j==n){ printf("%d ",i+1);}
             if(i%2==1&&j==1){printf("%d",i+1);}
-            p
+            printf("%d",i);
         }
     }
 }
