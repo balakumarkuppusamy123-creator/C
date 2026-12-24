@@ -8,7 +8,7 @@ int main() {
             if(i%2==0&&j==n){ printf("%d ",i+1);}
             if(i%2==1&&j==1){printf("%d ",i+1);}
             printf("%d ",i);
-        }
+        }printf("\n");
         
     }
     return 0;
