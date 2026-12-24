@@ -19,8 +19,9 @@ int main() {
         
     }
     for (int k = 0; k <=n/2; k++) {
+                printf("%d ",a[k] );
         printf("%d ",a[n-k-1] );
-        printf("%d ",a[k] );
+
         
     }
 	return 0;
