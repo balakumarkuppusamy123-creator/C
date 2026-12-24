@@ -1,7 +1,6 @@
 #include <stdio.h>
 
 void pattern(int n, int i, int j) {
-    // Base case: if row 'i' drops below 1, stop recursion
     if (i < 1) {
         return;
     }
