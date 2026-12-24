@@ -6,7 +6,7 @@ int main(){
         if(i>n){
             return;
         }
-        if(i<=j){
+        if(j<=i){
             printf("* ");
             pattern(n,i,j+1);
         }
