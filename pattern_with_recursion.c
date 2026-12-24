@@ -4,9 +4,7 @@ void pattern(int n, int i, int j) {
     if (i < 1) {
         return;
     }
-
-   
-    if (j <= i) {
+	if (j <= i) {
         printf("* ");
         pattern(n, i, j + 1);
     } else {
