@@ -15,9 +15,7 @@ void pattern(int n, int i, int j) {
 
 int main() {
     int num;
-    if (scanf("%d", &num) == 1 && num > 0) {
-        
-        pattern(num, num, 1);
-    }
+    scanf("%d", &num);
+     pattern(num, num, 1);
     return 0;
 }
