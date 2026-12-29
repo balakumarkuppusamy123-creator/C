@@ -29,7 +29,10 @@
 	    
 	}*/
 	void print (){
-	    struct node
+	    struct node* temp = head;
+	    while (temp.ne) {
+	        
+	    }
 	}
 	
 	 
