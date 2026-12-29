@@ -33,7 +33,7 @@
 	  tail=newnode;
 	}
 	void deleteatfront(){
-	    head
+	    head=head->next;
 	    
 	}
 	void deleteatend(){
