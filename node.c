@@ -32,7 +32,7 @@
 	    struct node* temp = head;
 	    while (temp.next!=NULL) {
 	        printf("%d ->",temp->data );
-	        
+	        temp=temp->next;
 	    }
 	}
 	
