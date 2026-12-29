@@ -32,12 +32,13 @@
 	  tail->next=newnode;
 	  tail=newnode;
 	}
-	/*void deleteatfront(){
+	void deleteatfront(){
+	    
 	    
 	}
 	void deleteatend(){
 	    
-	}*/
+	}
 	void print (){
 	    struct node* temp = head;
 	    while (temp!=NULL) {
