@@ -8,7 +8,7 @@
 	insertatfront(int value){
 	  struct node* newnode = malloc(sizeof(struct node*)); 
 	  newnode->data = value;
-	  newnode->next = NULL 
+	  newnode->next = NULL; 
 	}
 	insertatend(){
 	    
