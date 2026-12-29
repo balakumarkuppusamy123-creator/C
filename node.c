@@ -19,7 +19,8 @@
 	  newnode->data = value;
 	  newnode->next = NULL;
 	    
-	    
+	  newnode->next=tail;
+	  tail=newnode;
 	}
 	void deleteatfront(){
 	    
