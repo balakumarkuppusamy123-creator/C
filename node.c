@@ -40,6 +40,7 @@
 	    void insertatfront(20);
 	    void insertatend(30);
 	    void insertatend(40);
+	    void print()
 	    
 	}
 	
