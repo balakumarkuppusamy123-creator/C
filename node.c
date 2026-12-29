@@ -6,6 +6,9 @@
 		struct node* next;  
 		  
 	};
-	insertatfront()
+	insertatfront(){
+	    
+	}
+	
 	 
 
