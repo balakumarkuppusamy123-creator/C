@@ -28,7 +28,7 @@
 	void deleteatend(){
 	    
 	}*/
-	
+	void print (){}
 	
 	 
 
