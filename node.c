@@ -11,6 +11,10 @@
 	  newnode->data = value;
 	  newnode->next = NULL;
 	  
+	  if (head == NULL) {
+	      
+	  }
+	  
 	  newnode->next = head;
 	  head=newnode; 
 	}
