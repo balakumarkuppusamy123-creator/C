@@ -5,7 +5,7 @@
 	struct node* head;
 	struct node* tail;
 	insertatfront(int value){
-	    
+	  struct node* newnode = malloc;  
 	}
 	insertatend(){
 	    
