@@ -5,7 +5,7 @@
 		struct node* next;};
 	struct node* head;
 	struct node* tail;
-	insertatfront(int value){
+	void insertatfront(int value){
 	  struct node* newnode = malloc(sizeof(struct node*)); 
 	  newnode->data = value;
 	  newnode->next = NULL;
@@ -13,10 +13,10 @@
 	  newnode->next = head;
 	  head=newnode; 
 	}
-	insertatend(){
+	void insertatend(){
 	    
 	}
-	deleteatfront(){
+	void deleteatfront(){
 	    
 	}
 	deleteatend(){
