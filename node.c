@@ -28,7 +28,9 @@
 	void deleteatend(){
 	    
 	}*/
-	void print (){}
+	void print (){
+	    struct node
+	}
 	
 	 
 
