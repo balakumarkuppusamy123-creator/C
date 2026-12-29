@@ -1,11 +1,13 @@
 #include <stdio.h>
+#include <stdlib.h>
 	struct node{
 		int data;
 		struct node* next;};
 	struct node* head;
 	struct node* tail;
 	insertatfront(int value){
-	  struct node* newnode = malloc;  
+	  struct node* newnode = malloc(sizeof(struct node*)); 
+	  ne 
 	}
 	insertatend(){
 	    
