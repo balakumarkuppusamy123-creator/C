@@ -51,6 +51,7 @@
 	    void insertatend(30);
 	    void insertatend(40);
 	    void print();
+	    return 0;
 	    
 	}
 	
