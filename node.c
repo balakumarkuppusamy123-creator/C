@@ -11,7 +11,7 @@
 	  newnode->next = NULL;
 	  
 	  newnode->next = head;
-	   
+	  head=newnode; 
 	}
 	insertatend(){
 	    
