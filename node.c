@@ -3,7 +3,8 @@
 
 	struct node{
 		int data;
-		struct node* next =NULL;    
+		struct node* next =NULL;  
+		  
 	}
 	 
 
