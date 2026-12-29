@@ -30,7 +30,7 @@
 	}*/
 	void print (){
 	    struct node* temp = head;
-	    while (temp.ne) {
+	    while (temp.next!=NULL) {
 	        
 	    }
 	}
