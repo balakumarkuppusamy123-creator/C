@@ -4,7 +4,8 @@
 		struct node* next;};
 	struct node* head;
 	struct node* tail;
-	insertatfront(){
+	insertatfront(int value){
+	    
 	    
 	}
 	insertatend(){
