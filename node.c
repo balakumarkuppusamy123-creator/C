@@ -19,7 +19,7 @@
 	  newnode->next = head;
 	  head=newnode; 
 	}
-	void insertatend(){	  
+	void insertatend(int value){	  
 	  struct node* newnode = malloc(sizeof(struct node*)); 
 	  newnode->data = value;
 	  newnode->next = NULL;
