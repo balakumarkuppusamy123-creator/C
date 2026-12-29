@@ -7,7 +7,7 @@
 		  
 	};
 	struct node* head;
-	
+	struct node* tail;
 	insertatfront(){
 	    
 	}
