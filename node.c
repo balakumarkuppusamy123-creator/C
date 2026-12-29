@@ -25,12 +25,10 @@
 	void deleteatfront(){
 	    
 	}
-	deleteatend(){
+	void deleteatend(){
 	    
 	}
-	insertatfront(){
-	    
-	}
+	
 	
 	 
 
