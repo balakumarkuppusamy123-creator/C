@@ -12,7 +12,8 @@
 	  newnode->next = NULL;
 	  
 	  if (head == NULL) {
-	      
+	      head=newnode;
+	      tail=newnode;
 	  }
 	  
 	  newnode->next = head;
