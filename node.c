@@ -6,7 +6,6 @@
 	struct node* tail;
 	insertatfront(int value){
 	    
-	    
 	}
 	insertatend(){
 	    
