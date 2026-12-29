@@ -38,6 +38,8 @@
 	int main(){
 	    void insertatfront(10);
 	    void insertatfront(20);
+	    void insertatend(30);
+	    void insertatend(40);
 	    
 	}
 	
