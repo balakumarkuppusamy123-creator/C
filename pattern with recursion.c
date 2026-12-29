@@ -1,0 +1,21 @@
+#include <stdio.h>
+int main(){
+    int k=1;
+    void pattern(int n,int i,int j){
+        if(i>n){
+            return;
+        }
+        if(j<=i){
+            printf("%d",k);
+            k++;
+            pattern(n,i,j+1);
+        }
+        else{
+            printf("\n");
+            pattern(n,i+1,1);
+        }
+    }
+    int num;
+    scanf("%d",&num);
+    pattern(num,1,1);
+}
