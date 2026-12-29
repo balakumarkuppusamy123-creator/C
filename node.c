@@ -14,7 +14,7 @@
 	  if (head == NULL) {
 	      head=newnode;
 	      tail=newnode;
-	  };
+	  }
 	  
 	  newnode->next = head;
 	  head=newnode; 
@@ -23,6 +23,11 @@
 	  struct node* newnode = malloc(sizeof(struct node*)); 
 	  newnode->data = value;
 	  newnode->next = NULL;
+	  
+	  if (head == NULL) {
+	      head=newnode;
+	      tail=newnode;
+	  }
 	    
 	  tail->next=newnode;
 	  tail=newnode;
