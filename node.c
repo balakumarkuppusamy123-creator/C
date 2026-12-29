@@ -36,8 +36,8 @@
 	    }
 	}
 	int main(){
-	    void insertatfront(int value);
-	    void insertatfront(int value);
+	    void insertatfront(10);
+	    void insertatfront(20);
 	    
 	}
 	
