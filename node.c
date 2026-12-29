@@ -14,10 +14,10 @@
 	insertatend(){
 	    
 	}
-	deletionatfront(){
+	deleteatfront(){
 	    
 	}
-	deletionatend(){
+	deleteatend(){
 	    
 	}
 	insertatfront(){
