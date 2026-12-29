@@ -38,6 +38,7 @@
 	}
 	void deleteatend(){
 	    
+	    
 	}
 	void print (){
 	    struct node* temp = head;
