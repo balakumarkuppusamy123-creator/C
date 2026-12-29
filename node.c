@@ -40,7 +40,7 @@
 	}*/
 	void print (){
 	    struct node* temp = head;
-	    while (temp->next!=NULL) {
+	    while (temp!=NULL) {
 	        printf("%d ->",temp->data );
 	        temp=temp->next;
 	    }
