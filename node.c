@@ -22,12 +22,12 @@
 	  tail->next=newnode;
 	  tail=newnode;
 	}
-	void deleteatfront(){
+	/*void deleteatfront(){
 	    
 	}
 	void deleteatend(){
 	    
-	}
+	}*/
 	
 	
 	 
