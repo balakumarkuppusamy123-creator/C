@@ -9,6 +9,18 @@
 	insertatfront(){
 	    
 	}
+	insertatend(){
+	    
+	}
+	insertatfront(){
+	    
+	}
+	insertatfront(){
+	    
+	}
+	insertatfront(){
+	    
+	}
 	
 	 
 
