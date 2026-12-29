@@ -1,8 +1,9 @@
 #include <stdio.h>
 
-int main() {
+
 	struct node{
-	    
+		int data;
+		stru    
 	}
-	 return 0;
-}
+	 
+
