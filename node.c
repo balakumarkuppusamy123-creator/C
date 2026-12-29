@@ -46,11 +46,11 @@
 	    }
 	}
 	int main(){
-	    void insertatfront(10);
-	    void insertatfront(20);
-	    void insertatend(30);
-	    void insertatend(40);
-	    void print();
+	    insertatfront(10);
+	    insertatfront(20);
+	    insertatend(30);
+	    insertatend(40);
+	    print();
 	    return 0;
 	    
 	}
