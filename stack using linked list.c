@@ -8,7 +8,7 @@ struct node {
 struct node *head = NULL;
 struct node *tail = NULL;
 
-void insertatfront(int value) {
+void insertatend(int value) {
     struct node *newnode = malloc(sizeof(struct node));
     if (newnode == NULL) {
         printf("Memory allocation failed\n");
@@ -21,8 +21,8 @@ void insertatfront(int value) {
         head = newnode;
         tail = newnode;
     } else {
-        newnode->next = head;
-        head = newnode;
+        tail->next = newnode;
+        tail = newnode;
     }
 }
 void deleteatend() {
