@@ -26,10 +26,7 @@ void insertatfront(int value) {
 
 void insertatend(int value) {
     struct node *newnode = malloc(sizeof(struct node));
-    if (newnode == NULL) {
-        printf("Memory allocation failed\n");
-        return;
-    }
+    
     newnode->data = value;
     newnode->next = NULL;
 
