@@ -56,8 +56,7 @@ int main() {
     peek();
     deleteatend();
     peek();
-    deleteatend();
-    peek();
+
     return 0;
     }
 
