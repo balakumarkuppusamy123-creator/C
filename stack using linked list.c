@@ -46,5 +46,8 @@ void deleteatend() {
     tail = temp;
     tail->next = NULL;
 }
-void peek()
+void peek(){
+    printf("top element : %d\n",tail->data );
+}
+
 
