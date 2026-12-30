@@ -25,4 +25,25 @@ void insertatfront(int value) {
         head = newnode;
     }
 }
+void deleteatend() {
+    if (head == NULL) {
+        return;
+    }
+
+    if (head == tail) {
+        free(head);
+        head = NULL;
+        tail = NULL;
+        return;
+    }
+
+    struct node *temp = head;
+    while (temp->next != tail) {
+        temp = temp->next;
+    }
+
+    free(tail);
+    tail = temp;
+    tail->next = NULL;
+}
 
