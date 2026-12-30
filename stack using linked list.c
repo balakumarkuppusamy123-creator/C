@@ -50,5 +50,8 @@ void peek(){
     printf("top element : %d\n",tail->data );
 }
 int main() {
+    insertatend(30);
+    insertatend(40);
+
 
 
