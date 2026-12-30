@@ -51,7 +51,15 @@ void peek(){
 }
 int main() {
     insertatend(30);
+    peek();
     insertatend(40);
+    peek();
+    deleteatend();
+    peek();
+    deleteatend();
+    peek();
+    return 0;
+    }
 
 
 
