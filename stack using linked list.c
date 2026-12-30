@@ -46,4 +46,5 @@ void deleteatend() {
     tail = temp;
     tail->next = NULL;
 }
+void peek()
 
