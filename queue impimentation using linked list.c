@@ -12,7 +12,7 @@ void insertatend(int data) {
     Node *newnode = (Node *)malloc(sizeof(Node));
     newnode->data = data; 
     newnode->next = NULL; 
-    if (head=NULL) {
+    if (tail=NULL) {
         head=newnode;
         tail=newnode;
     }
@@ -36,6 +36,7 @@ void peek (){
 }
 
 int main() {
+    insertatend(10);
     
     return 0;
 }
