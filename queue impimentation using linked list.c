@@ -13,7 +13,8 @@ void insertatend(int data) {
     newnode->data = data; 
     newnode->next = NULL; 
     if (head=NULL) {
-        h
+        head=newnode;
+        tail=newnode;
     }
     
     tail->next=newnode;
