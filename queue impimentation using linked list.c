@@ -30,6 +30,9 @@ void deleteatfront() {
     head=head->next;
     
 }
+void peek (){
+    printf("%", );
+}
 
 int main() {
     
