@@ -31,7 +31,8 @@ void deleteatfront() {
     
 }
 void peek (){
-    printf("%", );
+    printf("%d\n->",head->data );
+    return;
 }
 
 int main() {
