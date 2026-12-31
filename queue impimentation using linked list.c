@@ -23,9 +23,10 @@ void insertatend(int data) {
 }
 void deleteatfront() {
     if (head=null) {
-        
+        return;
         
     }
+    else
     head=head->next;
     
 }
