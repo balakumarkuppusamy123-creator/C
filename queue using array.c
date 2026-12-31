@@ -6,6 +6,7 @@ int top=-1;
 void enqueue(int val){
     
     
+    
 }
 
 int main() {
