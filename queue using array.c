@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-int 
+int arr[]
 void queue(int val){
     
 }
