@@ -1,5 +1,7 @@
 #include <stdio.h>
-void 
+void queue(int val){
+    
+}
 
 int main() {
     // Write C code here
