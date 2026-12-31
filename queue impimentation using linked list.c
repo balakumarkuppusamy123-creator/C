@@ -12,7 +12,7 @@ void insertatend(int data) {
     struct Node *newnode = malloc(sizeof(struct Node));
     newnode->data = data; 
     newnode->next = NULL; 
-    if (tail=NULL) {
+    if (tail==NULL) {
         head=newnode;
         tail=newnode;
     }
