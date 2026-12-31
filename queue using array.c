@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 int arr[max];
-int 
+int f=0;
 void queue(int val){
     
     
