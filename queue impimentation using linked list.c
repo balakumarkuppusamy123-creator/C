@@ -14,6 +14,7 @@ void insertatend(int data) {
     newnode->next = NULL; 
     
     
+    
 }
 
 int main() {
