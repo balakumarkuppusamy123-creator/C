@@ -8,8 +8,8 @@ struct Node {
 
 Node *create_node(int data) {
     Node *newnode = (Node *)malloc(sizeof(Node));
-    newnode->data = data; n->next = NULL; }
-    return n;
+    newnode->data = data; 
+    newnode->next = NULL; 
 }
 
 int main() {
