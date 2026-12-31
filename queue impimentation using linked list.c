@@ -13,9 +13,11 @@ void insertatend(int data) {
     newnode->data = data; 
     newnode->next = NULL; 
     
-    
+    tail->next=newnode;
+    tail=newnode;
     
 }
+v
 
 int main() {
     
