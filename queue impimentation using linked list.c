@@ -4,12 +4,13 @@
 struct Node {
     int data;
     struct Node *next;
-} Node;
+} Node
 
-insertat(int data) {
+void insertatend(int data) {
     Node *newnode = (Node *)malloc(sizeof(Node));
     newnode->data = data; 
     newnode->next = NULL; 
+    
 }
 
 int main() {
