@@ -12,7 +12,9 @@ void insertatend(int data) {
     Node *newnode = (Node *)malloc(sizeof(Node));
     newnode->data = data; 
     newnode->next = NULL; 
-    
+    if (head=NULL) {
+        h
+    }
     
     tail->next=newnode;
     tail=newnode;
