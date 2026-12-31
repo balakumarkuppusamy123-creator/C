@@ -22,7 +22,7 @@ void insertatend(int data) {
     
 }
 void deleteatfront() {
-    if (head=NULL) {
+    if (head==NULL) {
         return;
         
     }
