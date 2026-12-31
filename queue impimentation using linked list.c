@@ -17,7 +17,10 @@ void insertatend(int data) {
     tail=newnode;
     
 }
-v
+void deleteatfront() {
+    
+    
+}
 
 int main() {
     
