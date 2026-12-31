@@ -37,6 +37,10 @@ void peek (){
 
 int main() {
     insertatend(10);
+    insertatend(20);
+    peek();
+    deleteatfront();
+    peek();
     
     return 0;
 }
