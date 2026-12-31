@@ -18,7 +18,7 @@ void insertatend(int data) {
     
 }
 void deleteatfront() {
-    
+    head=head->next;
     
 }
 
