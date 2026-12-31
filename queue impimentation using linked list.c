@@ -6,7 +6,7 @@ struct Node {
     struct Node *next;
 } Node;
 
-Node *create_node(int data) {
+insertat(int data) {
     Node *newnode = (Node *)malloc(sizeof(Node));
     newnode->data = data; 
     newnode->next = NULL; 
